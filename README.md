@@ -25,6 +25,8 @@ On 17 December 2026 `reproduce.sh` was run in a copy of this folder. All 28 resu
 
 This is the 15 December 2026 version. The robustness checks added to the manuscript later (storage sizing with NASA POWER irradiance, the Miyun station comparison, and the 11 household PV records) are not covered. Loads are synthetic. Weather: Open-Meteo ERA5 (CC BY 4.0), NASA POWER, PVGIS.
 
+Archive of the paper: https://doi.org/10.5281/zenodo.25240884
+
 ## Licence and AI use
 
 Code: MIT (`LICENSE`). Third-party data keep their source terms. AI tools helped write this code; see `AI_ASSISTANCE.md`.
