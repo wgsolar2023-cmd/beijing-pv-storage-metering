@@ -1,0 +1,12 @@
+972 first-cabinet scenarios at 369.36 kWp: independent cash flow residual (CNY) 1.8917489796876907e-10
+Largest 18th cabinet incremental NPV (CNY) -165320.43577380665
+LP validations 32 max kWh error 7.858034223318101e-10
+base maximum positive concavity violation 1.862645149230957e-09
+A joint positive 166 existing positive 296
+B joint positive 173 existing positive 276
+C joint positive 0 existing positive 0
+annual energy 2021 {'A': 714613.9706, 'B': 994154.4118, 'C': 4432257.9706, 'R': 3717644.0}
+25 rotations, 336 week shifts and full-load checks passed.
+All paper comparisons checked at the primary cap of 369.36 kWp.
+24 module cases, equal-NPV cost premiums, and 175 annual export-limit LP cases checked.
+ALL CHECKS PASSED
